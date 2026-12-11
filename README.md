@@ -7,51 +7,23 @@
 
 i build things that run on my own hardware and write down how they work. burner is the one i'd show first, then the agents that help me run the rest.
 
-<a href="https://github.com/patrickhere/burner">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/burner-dark.svg">
-    <img src="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/burner-light.svg" alt="burner: throwaway linux VMs on your own hardware" width="100%">
-  </picture>
-</a>
+### burner
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://hartforge.com/ai/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/agents-dark.svg">
-          <img src="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/agents-light.svg" alt="agentic ops: paimon and marbas" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/patrickhere/homebeat">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/homebeat-dark.svg">
-          <img src="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/homebeat-light.svg" alt="homebeat: small agent for family computers" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/patrickhere/keysmith">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/keysmith-dark.svg">
-          <img src="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/keysmith-light.svg" alt="keysmith: programs yubikey otp slots" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/cinderworks-mc">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/cinder-dark.svg">
-          <img src="https://raw.githubusercontent.com/patrickhere/patrickhere/main/assets/cinder-light.svg" alt="cinder works: minecraft mods and a modpack" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+[burner](https://github.com/patrickhere/burner) gives you throwaway linux VMs on your own hardware. a fresh firecracker microVM boots in a second or two, runs your command, and is deleted. nothing from the host is inside. rust, apache-2.0.
+
+```text
+$ burner run -- 'uname -a'
+$ burner shell --img debian
+```
+
+### more
+
+| project | what it is |
+| --- | --- |
+| [agentic ops](https://hartforge.com/ai/) | paimon plans and runs my infra, marbas builds. i read every diff, and nothing destructive runs without a yes. |
+| [homebeat](https://github.com/patrickhere/homebeat) | a small rust agent for family computers, reporting to my support page. |
+| [keysmith](https://github.com/patrickhere/keysmith) | programs yubikey otp slots so a touch types a login. windows, macos and linux. |
+| [cinder works](https://github.com/cinderworks-mc) | minecraft mods and a modpack for neoforge 1.21.1: plinthworks, nullspace and the foundry. |
 
 ```text
 -> hartforge.com/writing        tils and writeups
